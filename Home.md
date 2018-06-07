@@ -14,3 +14,7 @@ List of information, papers and standards of criteria :
 * https://www.govdata.de/web/guest/standardisierung
 * https://energiesysteme-zukunft.de/publikation-energieszenarien/
 * http://www.ipcc-data.org/ , http://www.ipcc-data.org/guidelines/index.html
+
+Example:
+https://github.com/openmod-initiative/common-energy-data-format/blob/master/examples/example_image.graphml
+Open with yEd editor.
